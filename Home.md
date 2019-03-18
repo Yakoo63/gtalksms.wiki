@@ -1,9 +1,3 @@
-## Beta Version on Google Play ##
-
-To have access to the Beta Program:
-  * First, join the [GTalkSMS Group on Google+](https://plus.google.com/communities/104184730248266023658)
-  * Then enable the Beta Version on [Google Play](https://play.google.com/apps/testing/com.googlecode.gtalksms)
-
 ## Description ##
 
 GTalkSMS enables you to **control your android phone through GTalk/XMPP** (send/receive SMS, make calls, locate your phone via GPS, activate WLAN or Bluetooth, etc.). It can be useful for those who prefer typing sms on a real keyboard. The app also notifies you about new "events" on the phone, like a new text message (SMS) or an incoming call. Think of it as an remote control for your android phone via GTalk/XMPP that informs you about recent events on your smartphone.
@@ -30,22 +24,9 @@ You can also give a donation with Paypal (specify the way you want to appear in 
 ### Propose icons ###
 Propose your GTalkSMS icons [here](http://code.google.com/p/gtalksms/issues/detail?id=151) with [this specifications](http://code.google.com/p/gtalksms/wiki/IconsAndGraphics).
 
-## Android Market ##
-
-| [GTalkSMS Full Version](https://market.android.com/details?id=com.googlecode.gtalksms) | [GTalkSMS Donate (removes ads from "Full" version)](https://market.android.com/details?id=com.googlecode.gtalksmsdonate) |
-|:---------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------|
-| [![](http://gtalksms.googlecode.com/files/gtalksms_market_link2.png)](https://market.android.com/details?id=com.googlecode.gtalksms) | [![](http://gtalksms.googlecode.com/files/gtalksmsdonate_market_link2.png)](https://market.android.com/details?id=com.googlecode.gtalksmsdonate) |
-| [on Appbrain](http://www.appbrain.com/app/gtalksms/com.googlecode.gtalksms) | [on Appbrain ](http://www.appbrain.com/app/gtalksms-donate/com.googlecode.gtalksmsdonate) |
-
-Please rate and leave a comment on the Android Market.
-
 ## Changelog ##
 [Can be found here](http://code.google.com/p/gtalksms/source/browse/Changelog).
 
 ## External Resources ##
 
 GTalkSMS source code is also available on [Git Hub](https://github.com/Yakoo63/GTalkSMS) and code statistics on [ohloh](http://www.ohloh.net/p/488885).
-
-Find last GTalkSMS news on [Google+ GTalkSMS Beta page](https://plus.google.com/100339048008516204201/posts/)
-
-Follow us on <a href='https://plus.google.com/100339048008516204201'>Google+</a>
